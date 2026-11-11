@@ -1,0 +1,20 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pygame-ce" />
+          <option value="myst-parser" />
+          <option value="pydata-sphinx-theme" />
+          <option value="sphinx" />
+          <option value="sphinx-autodoc-typehints" />
+          <option value="sphinx-copybutton" />
+          <option value="sphinx-paramlinks" />
+          <option value="sphinx-pydata-theme" />
+          <option value="sphinx-tabs" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
