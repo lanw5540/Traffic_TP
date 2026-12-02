@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "samva-server": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "src/samva/McpServer.py"]
+    }
+  }
+}
